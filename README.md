@@ -11,4 +11,4 @@ Hospital Patient Flow & Bed Occupancy Analysis (capstone): data analysis, dashbo
 Machine learning, data structures & algorithms, building projects
 
 ## Connect
-LinkedIn: [www.linkedin.com/in/varunkumar-v-65a033414]
+LinkedIn: [https://www.linkedin.com/in/varunkumar-v-65a033414]
