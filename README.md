@@ -1,5 +1,3 @@
-# varunkumar
-
 # Hi, I'm Varunkumar 👋
 Aspiring AI Engineer & Data Analyst | PGA Program, Imarticus Learning
 
